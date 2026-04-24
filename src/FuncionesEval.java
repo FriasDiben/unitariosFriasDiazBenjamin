@@ -35,7 +35,7 @@ public class FuncionesEval {
     public static String getTipoClima (double temperatura) {
         String res="ERROR";
         if(temperatura<=10){
-            res="FRIO";
+            res="FRÍO";
         } else if(temperatura>10 && temperatura<=20){
             res="NUBLADO";
         } else if(temperatura>20 && temperatura<=30){
